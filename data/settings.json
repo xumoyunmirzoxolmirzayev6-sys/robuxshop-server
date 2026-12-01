@@ -1,0 +1,38 @@
+{
+  "card": {
+    "number": "8600 0000 0000 0000",
+    "holder": "ISM FAMILIYA"
+  },
+  "packages": [
+    {
+      "id": "r50",
+      "robux": 50,
+      "price": 15000
+    },
+    {
+      "id": "r100",
+      "robux": 100,
+      "price": 24000
+    },
+    {
+      "id": "r200",
+      "robux": 200,
+      "price": 39000
+    },
+    {
+      "id": "r400",
+      "robux": 400,
+      "price": 75000
+    },
+    {
+      "id": "r800",
+      "robux": 800,
+      "price": 121000
+    },
+    {
+      "id": "r1000",
+      "robux": 1000,
+      "price": 130000
+    }
+  ]
+}
